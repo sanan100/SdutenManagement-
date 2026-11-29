@@ -3,7 +3,6 @@ def loadStudents():
     try:
         with open("students.json","r",encoding  = "utf-8") as f :
             students = json.load(f)
-            
         return students
 
     except FileNotFoundError as e:
@@ -12,3 +11,15 @@ def loadStudents():
     except json.JSONDecodeError as e:
         print(e)
         return []
+
+def saveStudents(students):
+    try:
+        with open("students.json","w", encoding = "utf-8") as f:
+            json.dump(students, f ,ident  = 4, ensure_ascii=False)
+        print("data saved succefly")
+
+        return True
+
+    except:
+        print("some errors occured.")
+        return False
