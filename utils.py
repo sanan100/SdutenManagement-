@@ -8,6 +8,9 @@ def getInt(message):
         if value < 0:
             print("Value cannot be negative")
             continue
+        if  value < 0 or value > 100:
+            print("again write grade")
+            continue
         return value
 
 def getFloat(message):
@@ -24,8 +27,8 @@ def getFloat(message):
 
 def getText(message):
     while True:
-
-            value = input(message)
+            value = input(message).strip()
             if len(value) == 0:
                 print("please write name")
+                continue
             return value

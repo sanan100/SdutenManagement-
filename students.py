@@ -1,17 +1,20 @@
+from database import *
 students = [] 
 def addProduct():
-    name = getText("enter name:")
-    surname = getText("enter surname:")
+    name = getText("enter name:").strip()
+    surname = getText("enter surname:").strip()
     age = getInt("enter age:")
     id = max([c["ID"]for c in students], default = 0) + 1
-    
+    grades = input("enter grades:")
+    grades = [int(grades.strip()) for grades in grades.split(",")]
     student = {
             "NAME": name,
             "SURNAME": surname,
             "ID": id,
             "AGE": age,
+            "GRADES": grades
     }
-
+    
     students.append(student)
     print("succefly append")
 
