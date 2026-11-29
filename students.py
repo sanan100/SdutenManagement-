@@ -6,9 +6,8 @@ def addStudent():
     surname = getText("enter surname:").strip()
     age = getInt("enter age:")
     id = max([c["ID"]for c in students], default = 0) + 1
-
-    grades = input("enter grades:")
-    grades = [int(grades.strip()) for grades in grades.split(",")]
+    
+    grades = getGrades("Plese number enter:")
     student = {
             "NAME": name,
             "SURNAME": surname,

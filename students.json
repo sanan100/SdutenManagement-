@@ -1,0 +1,42 @@
+[
+    {
+        "NAME": "sdf",
+        "SURNAME": "fff",
+        "ID": 1,
+        "AGE": 33,
+        "GRADES": [
+            5
+        ]
+    },
+    {
+        "NAME": "555",
+        "SURNAME": "5555",
+        "ID": 2,
+        "AGE": 0,
+        "GRADES": [
+            1
+        ]
+    },
+    {
+        "NAME": "vb",
+        "SURNAME": "fgdh",
+        "ID": 3,
+        "AGE": 4,
+        "GRADES": [
+            4,
+            5,
+            6
+        ]
+    },
+    {
+        "NAME": "ytgiyoi",
+        "SURNAME": "yugi",
+        "ID": 4,
+        "AGE": 55,
+        "GRADES": [
+            4,
+            7,
+            7
+        ]
+    }
+]

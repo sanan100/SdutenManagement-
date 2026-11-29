@@ -15,11 +15,11 @@ def loadStudents():
 def saveStudents(students):
     try:
         with open("students.json","w", encoding = "utf-8") as f:
-            json.dump(students, f ,ident  = 4, ensure_ascii=False)
+            json.dump(students, f ,indent  = 4, ensure_ascii=False)
         print("data saved succefly")
 
         return True
 
-    except:
-        print("some errors occured.")
+    except Exception as e:
+        print("some errors occured.",e)
         return False
